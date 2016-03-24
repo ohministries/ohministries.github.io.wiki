@@ -13,7 +13,7 @@ Welcome to the ohministries.github.io wiki!
 
 - https://zurb.com/university/lessons/wrangling-sass-import-files
 - http://joshbroton.com/my-sass-less-css-practices-modularization-nesting-variables-mixins-etc/
-- http://www.sitepoint.com/8-tips-help-get-best-sass/ **
+- http://www.sitepoint.com/8-tips-help-get-best-sass/
 
 ## Generally Useful
 
