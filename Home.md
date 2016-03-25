@@ -6,6 +6,7 @@ Welcome to the ohministries.github.io wiki!
 
 - https://github.com/shopify/liquid/wiki/Liquid-for-Designers
 - https://github.com/Shopify/liquid/wiki/Liquid-for-Programmers
+- http://remotesynthesis.com/general/2015/10/02/advanced-jekyll-templates/
 
 # Sass Best Practices
 
